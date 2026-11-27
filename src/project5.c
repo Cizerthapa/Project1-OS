@@ -127,7 +127,7 @@ int openDirectory(char *directoryName)
 
   // Find the directory with the given name in the current directory.
   // Check that its attribute is 0x10 to make sure it is a folder, not a file.
-  // directory_entry_t *entry = (directory_entry_t *)currentDirectory.startingAddress;
+    directory_entry_t *entry = (directory_entry_t *)currentDirectory.startingAddress;
     char found = 0;
 
     while (entry->filename[0] != 0)
